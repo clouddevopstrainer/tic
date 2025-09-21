@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: walmart-service
+spec:
+  selector:
+    app: walmart-app
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 8080
+  type: LoadBalancer
